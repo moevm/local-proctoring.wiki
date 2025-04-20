@@ -1,5 +1,7 @@
 # Макеты
 
+**Прототип. Подверглось изменениям в ходе разработки.**
+
 Ссылка на макеты: [https://miro.com/app/board/uXjVIanJGFc=/?share_link_id=319855018216](https://miro.com/app/board/uXjVIanJGFc=/?share_link_id=319855018216)
 
 ## Макет клиента
